@@ -1,6 +1,6 @@
 [package]
 name = "nu_plugin_highlight"
-version = "1.4.18+0.117.0"
+version = "1.4.19+0.118.0"
 authors = ["Tim 'Piepmatz' Hesse"]
 edition = "2024"
 repository = "https://github.com/cptpiepmatz/nu-plugin-highlight"
@@ -16,9 +16,9 @@ bat = { version = "0.24", default-features = false }
 
 [dependencies]
 # nu
-nu-plugin = "0.117.0"
-nu-protocol = "0.117.0"
-nu-path = "0.117.0"
+nu-plugin = "0.118.0"
+nu-protocol = "0.118.0"
+nu-path = "0.118.0"
 
 # highlighting
 syntect = { workspace = true }
